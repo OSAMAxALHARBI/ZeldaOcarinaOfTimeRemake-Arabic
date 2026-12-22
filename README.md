@@ -2,6 +2,11 @@
 
 <p align="center"><a href="https://iosamai.com/zelda-ocarina-of-time/"><img src="images/iosamai.png" alt="iosamai.com" height="64"></a></p>
 
+<p align="center">
+<a href="https://github.com/OSAMAxALHARBI/ZeldaOcarinaOfTimeRemake-Arabic/releases/latest"><img src="https://img.shields.io/github/downloads/OSAMAxALHARBI/ZeldaOcarinaOfTimeRemake-Arabic/total?style=for-the-badge&label=Downloads&color=d4a843" alt="Downloads"></a>
+<a href="https://iosamai.com/zelda-ocarina-of-time/"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fiosamai.com%2Fdata%2Fbadge-zelda-ocarina-of-time.json&style=for-the-badge" alt="Website views"></a>
+</p>
+
 ![](images/01.jpg)
 
 <div dir="rtl">

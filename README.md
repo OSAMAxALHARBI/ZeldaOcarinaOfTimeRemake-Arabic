@@ -14,120 +14,73 @@
 
 1. ملف اللعبة `nup.` بالإصدار **1.1.1**: إما ملف مدمج 1.1.1، أو ملف فيه اللعبة الأساسية مع التحديث (v131072، يسميه البعض 2.0.0). الاثنين مجربين ونفس الملفات.
 2. لغة اللعبة: **English**.
-3. محاكي [**Fritchii v5.8.4**](https://github.com/Frizti/Fritchii/releases/tag/fritchii-v5.8.4)، حمّل الملف `Fritchii-v5.8.4-Windows-x64.zip` (مو Source code ولا ملف debug-symbols)، فك ضغطه وشغّل `lichii.exe`.
+3. محاكي [**Fritchii v6.5**](https://github.com/Frizti/Fritchii/releases/tag/fritchii-v6.5)، حمّل الملف `Fritchii-v6.5-Windows-x64.zip` (مو Source code ولا ملف debug-symbols)، فك ضغطه وشغّل `fritchii.exe`. أول تشغيل يسألك عن الإعدادات المقترحة: اختر اللي يناسبك.
    - أول تشغيل للعبة يجهّز المؤثرات مرة وحدة (حوالي 15 دقيقة)، بعدها اللعب سلس من البداية.
 
 ## التثبيت
 
-**للكمبيوتر:** سكّر المحاكي (أو Longshot أو Hookshot أو NX2navi). حمّل [`ZeldaOoT-Arabic-3.0.1.zip`](https://github.com/OSAMAxALHARBI/ZeldaOcarinaOfTimeRemake-Arabic/releases/latest/download/ZeldaOoT-Arabic-3.0.1.zip) من [Releases](../../releases/latest) وفك ضغطه، وافتح `ZeldaOoTArabic.exe`. إذا ظهرت رسالة "Windows protected your PC"، اضغط More info ثم Run anyway.
+**للكمبيوتر:** سكّر اللعبة والمحاكي (أو Longshot أو Triforce أو ReLink). حمّل [`ZeldaOoT-Arabic-3.1.0.zip`](https://github.com/OSAMAxALHARBI/ZeldaOcarinaOfTimeRemake-Arabic/releases/latest/download/ZeldaOoT-Arabic-3.1.0.zip) من [Releases](../../releases/latest) وفك ضغطه، وافتح `ZeldaOoTArabic.exe`. إذا ظهرت رسالة "Windows protected your PC"، اضغط More info ثم Run anyway.
 
-الخطوة 1 في البرنامج تسألك **أين تلعب؟** اختر وحدة من خمس:
+الخطوة 1 في البرنامج تسألك **أين تلعب؟** اختر وحدة من ثلاث: بورت PC، المحاكيات، أو ملفات جاهزة.
 
-### 1) المحاكيات (ملف اللعبة، لكل المحاكيات)
+### المحاكيات (ملف اللعبة، لكل المحاكيات)
 
 1. اختر «المحاكيات» ثم «اختيار ملف اللعبة» وحدد ملف `nup.` حقك.
 2. الخطوة 2 (اختيارية): «اختيار الخط». الخط الافتراضي هو المسيري.
 3. الخطوة 3 (اختيارية): محاذاة النصوص. الافتراضي «بدون (كالسابق)»: كل سطر في وسط المربع. تقدر تختار «الحوار فقط» أو «الحوار والقوائم» أو «كل النصوص»، وكل خيار معه صور من اللعبة توضح الفرق.
-4. الخطوة 4 (اختيارية): «مودات إضافية» (تحت).
-5. الخطوة 5: «تثبيت التعريب». إذا كان عليه إصدار أقدم يصير الزر «تحديث التعريب».
-6. شغّل اللعبة من المحاكي.
+4. الخطوة 4: «تثبيت التعريب». إذا كان عليه إصدار أقدم يصير الزر «تحديث التعريب».
+5. شغّل اللعبة من المحاكي.
 
 البرنامج يتأكد إن الملف هو الإصدار 1.1.1 قبل أي تعديل، ويرفضه بدون تغيير إذا ما كان كذا. بعدها يعدّل ملف `nup.` ويحفظ بيانات الإزالة في مكانين: ملف `arabic-undo.` جنب ملف اللعبة، ونسخة ثانية داخل ملف اللعبة نفسه.
 
-**التحديث من إصدار أقدم إلى 3.0.1:** افتح البرنامج الجديد، اختر نفس الملف واضغط «تحديث التعريب». ما تحتاج تزيل الإصدار القديم أول، وحتى لو ضاع ملف `arabic-undo.` القديم، البرنامج يحاول يرجّع الملف الأصلي من ملف اللعبة نفسه ويتأكد منه، وإذا ما قدر ما يغيّر شيء.
+**التحديث من إصدار أقدم إلى 3.1.0:** افتح البرنامج الجديد، اختر نفس الملف واضغط «تحديث التعريب». ما تحتاج تزيل الإصدار القديم أول، وحتى لو ضاع ملف `arabic-undo.` القديم، البرنامج يحاول يرجّع الملف الأصلي من ملف اللعبة نفسه ويتأكد منه، وإذا ما قدر ما يغيّر شيء.
 
 **على ملفك تعريب آخر؟** البرنامج يكتشفه ويقول لك، ويعطيك زر «أزل التعريب الآخر وأرجع الملف أصليا». يتأكد من كل ملف قبل الحفظ، وإذا ما تطابق شيء مع الأصلي ما يغيّر شيء. بعدها تثبّت تعريبنا عادي.
 
-### Longshot (عندك Longshot مبني)
+### بورت PC: Longshot أو Triforce أو ReLink
 
-1. اختر «Longshot» ثم «اختيار مجلد Longshot».
-2. **أي مجلد تختار؟** مجلد اللعبة اللي صنعه Longshot Launcher: فيه `longshot.exe` ومجلد `romfs` (افتراضيا `Games\Longshot` في مجلد المستخدم). لو اخترت المجلد اللي فوقه أو `bin`، البرنامج يلقى المجلد الصح بنفسه.
-3. اختر الخط، ثم «تثبيت التعريب»، وشغّل `longshot.exe`.
-4. التعريب ينزل في مجلد المودات حق Longshot: `mods\Arabic (iOsamai)`، وملفات اللعبة تبقى كما هي. والبرنامج يضبط لغة اللعبة في `language.txt` على English (US)، لأن التعريب ما يظهر بلغة ثانية. «إزالة التعريب» يرجّع لغتك.
-5. مجرب على Longshot **v3.0.0-rc.3**. بعد أي تحديث لـ Longshot يعيد بناء اللعبة، ثبّت التعريب مرة ثانية.
-6. إذا Longshot مبني من ملف `nup.` عليه تعريب، البرنامج يقول لك وما يغيّر شيء: أزل التعريب من ملف `nup.` بالبرنامج، ثم ابنِ Longshot منه من جديد في Longshot Launcher.
+ما عندك بورت؟ في الخطوة 1 أزرار تفتح صفحة كل بورت. البورت يبني اللعبة من ملفك على جهازك، وبعدها ترجع للبرنامج وتضغط «تحقق مرة أخرى». البرنامج ما يبني البورت لك.
 
-### 2) Hookshot (عندك Hookshot مبني)
+1. اختر «بورت PC». إذا عندك Longshot 4 البرنامج يلقاه بنفسه ويعرض كل ملفات اللعب (Profiles) اللي فيه. أو اضغط «اختيار مجلد البورت».
+2. **أي مجلد تختار في Triforce و ReLink و Longshot 3؟** مجلد اللعبة اللي صنعه البورت: فيه مجلد `romfs` وملف `image.bin`. لو اخترت المجلد اللي فوقه أو `bin`، البرنامج يلقى المجلد الصح بنفسه، ويعرف أي بورت جديد من نفس العائلة حتى لو اسمه تغيّر.
+3. اختر الخط، ثم «تثبيت التعريب»، وشغّل اللعبة من البورت.
+4. التعريب ينزل كمود، وملفات اللعبة تبقى كما هي. في ReLink مكانه مجلد لحاله جنب اللعبة (`Arabic (iOsamai)`) مع سطر في `relink_env.txt`، وما يظهر في صفحة المودات حقته. البرنامج يضبط لغة اللعبة على English (US)، لأن التعريب ما يظهر بلغة ثانية. «إزالة التعريب» يرجّع كل شيء كما كان.
+5. مجرب على Longshot **v4.2.0** و Triforce **v1.0** و ReLink **v0.7.9.5**. لو بنيت اللعبة من جديد وراح التعريب، ثبّته مرة ثانية.
+6. إذا البورت مبني من ملف `nup.` عليه تعريب، البرنامج يقول لك وما يغيّر شيء: أزل التعريب من ملف `nup.` بالبرنامج، ثم ابنِ اللعبة منه من جديد.
 
-1. اختر «Hookshot» ثم «اختيار مجلد Hookshot».
-2. **أي مجلد تختار؟** مجلد اللعبة اللي صنعه Hookshot Builder: فيه `hookshot.exe` ومجلد `romfs` (مو مجلد `bin` اللي بداخله، ومو مجلد Hookshot Builder نفسه). لو اخترت المجلد اللي فوقه أو `bin`، البرنامج يلقى المجلد الصح بنفسه.
+قوائم البورت نفسه (مثل قائمة Insert في Longshot) من صاحب البورت وتبقى بلغته. التعريب للعبة نفسها.
 
-   ![مجلد لعبة Hookshot](images/hookshot-folder.jpg)
+**تلعب على Hookshot أو NX2navi؟** المشروعين توقفوا وصاروا Triforce. البرنامج ما عاد يثبّت فيهم، لكنه يزيل التعريب منهم ويطلّع حفظك إلى بورت ثاني أو إلى المحاكي.
 
-   **1** اسم المجلد اللي تختاره · **2** فيه `hookshot.exe` · **3** وفيه مجلد `romfs`
-3. اختر الخط، ثم «تثبيت التعريب»، وشغّل `hookshot.exe`.
-4. التعريب ينزل في مجلد المودات حق Hookshot: `mods\Arabic (iOsamai)`، وملفات اللعبة تبقى كما هي. مع التعريب تظهر أزرار يد التحكم اللي تلعب فيها (PlayStation أو Xbox أو Steam Deck) من نظام Hookshot نفسه.
-5. التعريب مجرب على Hookshot **v2.1.0**. إذا نسختك أقدم، البرنامج يقول لك وتقدر تحمّل الأحدث أو تتجاهل.
-6. بعد أي تحديث لـ Hookshot يعيد بناء اللعبة، ثبّت التعريب مرة ثانية.
-
-### 3) بناء Hookshot لي (ما عندك Hookshot)
-
-1. اختر «بناء Hookshot لي» ثم «اختيار ملف اللعبة» وحدد ملف `nup.` حقك (الإصدار 1.1.1، أصلي بدون تعريب).
-2. اختر الإصدار: **Hookshot v2.1.0 (المجرب)**، وهو الافتراضي وينصح به، أو «آخر إصدار (على مسؤوليتك)»: ما جُرّب مع التعريب وقد لا يعمل.
-3. اضغط «بناء Hookshot والتثبيت» واختر المكان. يحتاج 45 جيجا فارغة أو أكثر (أكثر على أقراص exFAT) ونحو 40 دقيقة.
-4. البرنامج ينزّل Hookshot ويتأكد من كل ملف، ويبني اللعبة على جهازك، ثم يضيف التعريب وينقل أحدث حفظ عندك.
-5. تلقى اللعبة في مجلد `Zelda OoT (Hookshot)` داخل المكان اللي اخترته: شغّل `hookshot.exe` منه. أول تشغيل أبطأ قليلا.
-
-**صفحة Hookshot انحذفت من GitHub:** حفظنا نسخة احتياطية مطابقة من v2.1.0، [`Hookshot-v2.1.0-BuilderParts.zip`](https://drive.google.com/file/d/1ivPgod2dfPcUVpbr72JRijWfKHK6E7Sl/view?usp=sharing) (فيها كود Hookshot المصدري ورخصته GPL). البرنامج ينزلها بنفسه من Google Drive (جربناه بعد حذف الصفحة)، أو تقدر تنزلها وتحطها كما هي (بدون فك) جنب البرنامج أو في مجلد التنزيلات، أو تختارها من البرنامج. يتأكد من كل ملف فيها قبل ما يستخدمه.
-
-البناء يصير على جهازك، فبرنامج الحماية يفحص الملفات. إذا حذف ملف من أدوات البناء (مثل `clang.exe`)، البرنامج يوقف ويقول لك: رجّعه من الحجر وحاول مرة ثانية.
-
-### 4) NX2navi (عندك NX2navi مبني)
-
-1. اختر «NX2navi» ثم «اختيار مجلد NX2navi»: المجلد اللي فيه `ocarina.exe` ومجلد `romfs`.
-2. اختر الخط، ثم «تثبيت التعريب»، وشغّل اللعبة.
-3. التعريب ينزل في `mods\Arabic (iOsamai)` داخل مجلد اللعبة، وملفات اللعبة تبقى كما هي. البرنامج يقرأ ملفات اللعبة الأصلية من NX2navi نفسه، فما تحتاج ملف `nup.`.
-4. التعريب مجرب على NX2navi **0.9.0**. على إصدار ثاني البرنامج يقول لك، ويخليك تثبت على مسؤوليتك.
-5. أزرار PlayStation وXbox تختارها من إعدادات NX2navi نفسه (Controls).
-
-### 5) بناء NX2navi لي (ما عندك NX2navi)
-
-1. اختر «بناء NX2navi لي» ثم «اختيار ملف اللعبة» وحدد ملف `nup.` حقك (الإصدار 1.1.1، أصلي بدون تعريب).
-2. اختر الإصدار: **NX2navi 0.9.0 (المجرب)**، الافتراضي، أو «آخر إصدار (على مسؤوليتك)».
-3. اضغط «بناء NX2navi والتثبيت» واختر المكان: **قرص بنظام NTFS** فيه 40 جيجا فارغة (أقراص USB بنظام exFAT تخلي البناء بطيء جدا).
-4. البرنامج ينزّل NX2navi من صفحته في GitHub ويتأكد من ملفاته، ويبني اللعبة على جهازك (30 إلى 40 دقيقة)، ثم يضيف التعريب وينقل أحدث حفظ عندك.
-5. تلقى اللعبة في مجلد `Zelda OoT (NX2navi)`: شغّل `ocarina.exe` منه.
-
-في Hookshot وNX2navi تبقى الأسطر في الوسط؛ خيارات المحاذاة للمحاكيات فقط.
+في البورتات تبقى الأسطر في الوسط؛ خيارات المحاذاة للمحاكيات فقط.
 
 ## نقل الحفظ
 
-- في Longshot وHookshot وNX2navi، الخطوة 3 «نقل الحفظ» تنقل حفظك من Fritchii أو Lichii أو Eden، أو من Port للثاني (NX2navi إلى Hookshot أو العكس). البرنامج يلقى الحفظ بنفسه، أو تختار المجلد.
-- **ترجع للمحاكي؟** في نفس الخطوة زر «نقل الحفظ إلى المحاكي»: ينقل حفظ Hookshot أو NX2navi إلى Fritchii أو Lichii أو Eden. حفظ المحاكي القديم ينحفظ في نسخة في `%LOCALAPPDATA%\ZeldaOoTArabic\save-backups`. ما لقى البرنامج اللعبة في المحاكي؟ شغّلها فيه مرة، ثم Open Save Data Location واختر المجلد.
-- الحفظ القديم ما ينحذف: Hookshot يحفظ نسخة في `user\save-backups`، وNX2navi يحفظ نسخة منه بنفسه.
+- في بورت PC، الخطوة 3 «نقل الحفظ» تنقل حفظك إلى البورت من Fritchii أو Lichii أو Eden أو من بورت ثاني. البرنامج يلقى الحفظ بنفسه، أو تختار المجلد.
+- **ترجع للمحاكي؟** في نفس الخطوة زر «نقل الحفظ إلى المحاكي». حفظ المحاكي القديم ينحفظ في نسخة في `%LOCALAPPDATA%\ZeldaOoTArabic\save-backups`. ما لقى البرنامج اللعبة في المحاكي؟ شغّلها فيه مرة، ثم Open Save Data Location واختر المجلد.
+- الحفظ القديم ما ينحذف: البرنامج يحفظ نسخة منه قبل النقل.
 - ما لقى البرنامج حفظك؟ اضغط «أين أجد الحفظ؟»: الأسهل في المحاكي تضغط على اللعبة بالزر الأيمن ثم Open Save Data Location وتختار المجلد اللي ينفتح.
 - **من ملف 1.1.1 إلى ملف 2.0.0:** الاثنين نفس اللعبة ونفس الحفظ. في المحاكي الحفظ محفوظ في المحاكي نفسه مو في ملف اللعبة، فتغيير الملف ما يضيّعه: ثبّت التعريب على الملف الجديد وكمّل.
 - سكّر اللعبة والمحاكي قبل نقل الحفظ.
 
 ### ملفات المود (Mac وأي Port أو محاكي)
 
-حمّل [`ZeldaOoT-Arabic-3.0.1-Mod-Files.zip`](https://github.com/OSAMAxALHARBI/ZeldaOcarinaOfTimeRemake-Arabic/releases/latest/download/ZeldaOoT-Arabic-3.0.1-Mod-Files.zip) من [Releases](../../releases/latest) وفك ضغطه. فيه مجلد `Arabic (iOsamai)` (فيه `romfs` و`exefs`) بالخط المسيري وكل سطر في الوسط. انسخه لمجلد المودات في اللي تلعب فيه:
-- **محاكي على Mac** (Eglantine أو Lichii، لأجهزة Mac بمعالج Apple M1 وأحدث) **أو أي محاكي ثاني:** مجلد مودات اللعبة (رقمها `0400486024DEC000`)، بالطريقة اللي يشرحها المحاكي.
-- **Port ثاني على الكمبيوتر:** مجلد `mods` جنب ملف اللعبة `exe`. (لـ Hookshot وNX2navi استخدم البرنامج: أسهل ومجرب.)
+حمّل [`ZeldaOoT-Arabic-3.1.0-Mod-Files.zip`](https://github.com/OSAMAxALHARBI/ZeldaOcarinaOfTimeRemake-Arabic/releases/latest/download/ZeldaOoT-Arabic-3.1.0-Mod-Files.zip) من [Releases](../../releases/latest) وفك ضغطه. فيه مجلدين بالخط المسيري: `Arabic (iOsamai)` (التعريب كله) و`Arabic (iOsamai) - emulators only` (يخلي كل سطر في الوسط، للمحاكيات فقط).
+- **محاكي على Mac** (Eglantine أو Lichii، لأجهزة Mac بمعالج Apple M1 وأحدث) **أو أي محاكي ثاني:** انسخ المجلدين لمجلد مودات اللعبة (رقمها `0400486024DEC000`)، بالطريقة اللي يشرحها المحاكي. في Fritchii 6 المود الجديد يبدأ مقفل: فعّله من Add-Ons.
+- **بورت على الكمبيوتر:** انسخ `Arabic (iOsamai)` فقط لمجلد `mods` في مجلد اللعبة، وخلّ السطر اللي بدون # في `language.txt` هو `en-US`. (البرنامج أسهل ومجرب: اختر «بورت PC».)
 
 لعبتك لازم تكون الإصدار 1.1.1 وبالإنجليزي. هذي الطريقة **ما اختبرها صاحب التعريب** على كل الأجهزة والـ Ports. إذا جربتها، قل لي من صفحة التواصل في iosamai.com.
 
 البرنامج بالعربي، وفيه زر English فوق إذا تبيه بالإنجليزي.
 
-## مودات إضافية
+## المودات اللي كانت في 3.0
 
-الخطوة 4 «مودات إضافية» في البرنامج فيها مودات مجربة مع التعريب: لكل مود صور وشرح، وبعضها فيديو، وتشغله أو توقفه بزر واحد ثم «تطبيق». المودات تنزل في مجلد مودات المحاكي كما هي من أصحابها بدون أي تعديل، وتقدر تلغيها في أي وقت من نفس الصفحة.
+البرنامج ما عاد يضيف مودات. لو أضفت مودات من إصدار سابق، يلقاها البرنامج ويعطيك زر واحد يزيلها، والتعريب يبقى. تبي مودات؟ حمّلها من صفحات أصحابها.
 
-| المود | وش يسوي | صاحبه | الرخصة |
-|---|---|---|---|
-| [Always-On Rupee Counter](https://gamebanana.com/mods/737829) | عداد الروبيات ظاهر دائما (الرصيد والحد، أو الرصيد فقط) | PixelSage | CC BY-NC-ND 4.0 |
-| [HUD of Time](https://gamebanana.com/mods/738051) | ساعة عالم اللعبة على الشاشة (12 أو 24 ساعة) | PixelSage | CC BY-NC-ND 4.0 |
-| [Auto Jump](https://gamebanana.com/mods/739034) | لينك يقفز وحده من الحواف مثل نسخة 1998 | HanSoloBlaster, afiaka87 | MIT |
-| [Fast Travel](https://gamebanana.com/mods/737882) | قائمة تنقل سريع بالضغط على L3 و R3 (الأماكن اللي زرتها أو كل الأماكن) مع صورها | HanSoloBlaster | MIT |
-| [Movement Speed Increase](https://gamebanana.com/mods/739234) | الركض أسرع بمرة ونصف | Zerossa | MIT |
-| [Hero Mode](https://gamebanana.com/mods/738612) | ضرر مضاعف وبدون قلوب تسقط | p3k07 | CC BY-NC-ND 4.0 |
-| [Button prompts](https://github.com/exgde/oot-switch2-button-prompts) | أزرار PlayStation أو Xbox أو Steam Deck، ويبقى شعار التعريب | exgde | ينزل من صفحة صاحبه |
+## الترجمة في 3.1.0
 
-- كلها للمحاكي فقط، ما عدا «وضع البطل» يشتغل في Hookshot وNX2navi بعد. باقي المودات تغيّر كود اللعبة، وهذا ما يشتغل في الـ Ports. (في Hookshot وNX2navi تظهر أزرار يدك من نفسها.)
-- كلها مطفأة في البداية. إذا وجد البرنامج مودات مثبتة عندك في المحاكي من قبل، يقول لك ويعرضها مفعّلة، وتقدر تطفيها.
-- كل المودات داخل البرنامج، ما عدا أزرار PlayStation وXbox وSteam Deck: تنزل من صفحة صاحبها وقت ما تختارها (نحو 67 ميجابايت).
-- إذا كان المود مثبت عندك من قبل، البرنامج يكتب «مثبت عندك» وما يلمسه.
-- «التنقل السريع» بكل الأماكن: احفظ نسخة من حفظك قبله.
+- أسماء وظائف فريق العمل في شاشة النهاية صارت بالعربي (234 سطر)، وأسماء الأشخاص تبقى كما كتبتها اللعبة.
+- أسماء المناطق تظهر صحيحة في لوحة Progress حقت Longshot (كانت معكوسة).
 
 ## الترجمة في 3.0.0
 
@@ -155,11 +108,11 @@
 
 ## الإزالة
 
-افتح البرنامج، اختر نفس الطريقة ونفس الملف (أو المجلد)، وفي الخطوة 5 «التثبيت» اضغط «إزالة التعريب» ثم أكّد:
+افتح البرنامج، اختر نفس الطريقة ونفس الملف (أو المجلد)، وفي الخطوة 4 «التثبيت» اضغط «إزالة التعريب» ثم أكّد:
 - ملف اللعبة: يرجع الملف الأصلي كما كان بالضبط.
-- Longshot وHookshot وNX2navi: ينحذف مجلد `mods\Arabic (iOsamai)` (وفي Hookshot ترجع الملفات الإنجليزية لو كانت من 2.0).
+- البورت: ينحذف مجلد `Arabic (iOsamai)` من مودات البورت وترجع لغتك.
 - ملفات المود: احذف مجلد `Arabic (iOsamai)` من مجلد المودات.
-- المودات الإضافية: من صفحة «مودات إضافية» أطفئ المود ثم «تطبيق».
+- مودات من إصدار سابق: زر «إزالة المودات» في نفس الخطوة.
 
 ## مشاكل معروفة
 
@@ -195,120 +148,73 @@ logo and the boss title cards. The Arabic replaces English.
 1. The game's `.nup` file at version **1.1.1**: either a merged 1.1.1 file, or the base game with the update
    (v131072, some call it 2.0.0). Both are tested and hold the same files.
 2. Game language: **English**.
-3. The [**Fritchii v5.8.4**](https://github.com/Frizti/Fritchii/releases/tag/fritchii-v5.8.4) emulator: download `Fritchii-v5.8.4-Windows-x64.zip` (not Source code or the debug-symbols file), extract it and run `lichii.exe`.
+3. The [**Fritchii v6.5**](https://github.com/Frizti/Fritchii/releases/tag/fritchii-v6.5) emulator: download `Fritchii-v6.5-Windows-x64.zip` (not Source code or the debug-symbols file), extract it and run `fritchii.exe`. Its first start asks about recommended settings: pick what suits you.
    - The first start of the game prepares its shaders once (about 15 minutes); after that it plays smoothly.
 
 ### Install
 
-**On PC:** close the emulator (or Longshot, Hookshot or NX2navi). Download [`ZeldaOoT-Arabic-3.0.1.zip`](https://github.com/OSAMAxALHARBI/ZeldaOcarinaOfTimeRemake-Arabic/releases/latest/download/ZeldaOoT-Arabic-3.0.1.zip) from [Releases](../../releases/latest), extract it and open `ZeldaOoTArabic.exe`. If "Windows protected your PC" appears, click More info, then Run anyway.
+**On PC:** close the game and the emulator (or Longshot, Triforce or ReLink). Download [`ZeldaOoT-Arabic-3.1.0.zip`](https://github.com/OSAMAxALHARBI/ZeldaOcarinaOfTimeRemake-Arabic/releases/latest/download/ZeldaOoT-Arabic-3.1.0.zip) from [Releases](../../releases/latest), extract it and open `ZeldaOoTArabic.exe`. If "Windows protected your PC" appears, click More info, then Run anyway.
 
-Step 1 in the program asks **Where do you play?** Pick one of five:
+Step 1 in the program asks **Where do you play?** Pick one of three: PC port, emulators, or ready files.
 
-#### 1) Emulators (the game file, every emulator)
+#### Emulators (the game file, every emulator)
 
 1. Pick "Emulators", then "Choose game file" and select your `.nup`.
 2. Step 2 (optional): "Choose font". The default is El Messiri.
 3. Step 3 (optional): text alignment. The default "Off (as before)" centres every line. You can choose "Dialogue only", "Dialogue + menus" or "All text"; each option shows pictures from the game.
-4. Step 4 (optional): "Extra mods" (below).
-5. Step 5: "Install". If an older version is on the file, the button reads "Update the patch".
-6. Start the game in the emulator.
+4. Step 4: "Install". If an older version is on the file, the button reads "Update the patch".
+5. Start the game in the emulator.
 
 The installer checks that the file is version 1.1.1 before changing anything, and refuses it without changes otherwise. It then patches your `.nup` and keeps the removal data in two places: an `.arabic-undo` file next to the game file, and a second copy inside the game file itself.
 
-**Updating an older version to 3.0.1:** open the new installer, pick the same file and press "Update the patch". There is no need to remove the old version first. Even if the old `.arabic-undo` file is lost, the installer tries to rebuild the original from the game file itself and checks it; if it cannot, nothing is changed.
+**Updating an older version to 3.1.0:** open the new installer, pick the same file and press "Update the patch". There is no need to remove the old version first. Even if the old `.arabic-undo` file is lost, the installer tries to rebuild the original from the game file itself and checks it; if it cannot, nothing is changed.
 
 **Another patch on your file?** The installer finds it, tells you, and offers "Remove the other patch and restore the file". Every file is checked before saving; if anything does not match the original, nothing is changed. Then install our patch as usual.
 
-#### Longshot (you already built Longshot)
+#### PC port: Longshot, Triforce or ReLink
 
-1. Choose "Longshot", then "Choose Longshot folder".
-2. **Which folder?** The game folder the Longshot Launcher made: it has `longshot.exe` and a `romfs` folder (by default `Games\Longshot` in your user folder). If you pick the folder above it or `bin`, the installer finds the right one.
-3. Choose a font, then "Install the patch", and start `longshot.exe`.
-4. The patch goes into Longshot's mods folder, `mods\Arabic (iOsamai)`; the game files stay as they are. The installer sets the game language in `language.txt` to English (US), because the Arabic does not show in another language. "Remove" puts your language back.
-5. Tested on Longshot **v3.0.0-rc.3**. After any Longshot update that rebuilds the game, install the patch again.
-6. If your Longshot was built from a patched `.nup`, the installer tells you and changes nothing: remove the patch from the `.nup` with the installer, then build Longshot from it again in the Longshot Launcher.
+No port yet? Step 1 has buttons that open each port's page. The port builds the game from your own file on your PC; then come back and press "Check again". The installer does not build ports.
 
-#### 2) Hookshot (you already built Hookshot)
+1. Pick "PC port". Longshot 4 is found by itself, with every profile in it. Or press "Choose the port folder".
+2. **Which folder for Triforce, ReLink and Longshot 3?** The game folder the port made: it has a `romfs` folder and `image.bin`. If you pick the folder above it or `bin`, the installer finds the right one, and it recognises a new port of the same family even under a new name.
+3. Choose a font, press "Install the patch", and start the game from the port.
+4. The patch goes in as a mod; the game files stay as they are. In ReLink it sits in its own folder next to the game (`Arabic (iOsamai)`) with a line in `relink_env.txt`, so ReLink's Mods page does not list it. The installer sets the game language to English (US), because the Arabic does not show in another language. "Remove" puts everything back as it was.
+5. Tested on Longshot **v4.2.0**, Triforce **v1.0** and ReLink **v0.7.9.5**. If you rebuild the game and the Arabic is gone, install it again.
+6. If the port was built from a patched `.nup`, the installer tells you and changes nothing: remove the patch from the `.nup` with the installer, then build the game from it again.
 
-1. Pick "Hookshot", then "Choose Hookshot folder".
-2. **Which folder?** The game folder the Hookshot Builder made: it has `hookshot.exe` and a `romfs` folder (not the `bin` folder inside it, and not the Hookshot Builder's own folder). If you pick the folder above it or `bin`, the installer finds the right one.
+The port's own menus (such as Longshot's Insert menu) belong to the port and stay in its languages. The patch translates the game.
 
-   ![Hookshot game folder](images/hookshot-folder.jpg)
+**Playing on Hookshot or NX2navi?** Both projects ended and became Triforce. The installer no longer installs into them, but it still removes the patch and moves your save out to another port or to the emulator.
 
-   **1** the folder you choose · **2** it has `hookshot.exe` · **3** and a `romfs` folder
-3. Pick a font, press "Install", then start `hookshot.exe`.
-4. The patch goes into Hookshot's mods folder, `mods\Arabic (iOsamai)`, and the game files stay as they are. With the patch, Hookshot's own system shows the buttons of the pad you play with (PlayStation, Xbox or Steam Deck).
-5. The patch is tested on Hookshot **v2.1.0**. If yours is older, the installer tells you; download the newer one or ignore it.
-6. After a Hookshot update that rebuilds the game, install the patch again.
-
-#### 3) Build Hookshot (no Hookshot yet)
-
-1. Pick "Build Hookshot", then "Choose game file" and select your `.nup` (version 1.1.1, original, with no patch on it).
-2. Pick the version: **Hookshot v2.1.0 (tested)**, the default and recommended, or "The latest (at your own risk)": not tested with the patch and may not work.
-3. Press "Build and install" and choose where it goes. It needs 45 GB free or more (more on exFAT drives) and about 40 minutes.
-4. The installer downloads Hookshot, checks every file, builds the game on your PC, then adds the patch and copies your newest save.
-5. The game is in a `Zelda OoT (Hookshot)` folder inside the place you chose: start `hookshot.exe` from it. The first start is a bit slower.
-
-**Hookshot's GitHub page was removed:** an identical backup of v2.1.0 is kept, [`Hookshot-v2.1.0-BuilderParts.zip`](https://drive.google.com/file/d/1ivPgod2dfPcUVpbr72JRijWfKHK6E7Sl/view?usp=sharing) (with Hookshot's source code and its GPL licence). The installer downloads it from Google Drive by itself (tested after the page was removed); you can also download it and put it, unextracted, next to the installer or in Downloads, or choose it in the installer. Every file inside is checked before use.
-
-The build runs on your PC, so your antivirus checks the files. If it removes a build tool (such as `clang.exe`), the installer stops and tells you: restore it from quarantine and try again.
-
-#### 4) NX2navi (you already built NX2navi)
-
-1. Pick "NX2navi", then "Choose NX2navi folder": the folder with `ocarina.exe` and a `romfs` folder.
-2. Pick a font, press "Install", then start the game.
-3. The patch goes into `mods\Arabic (iOsamai)` inside the game folder, and the game files stay as they are. The installer reads the original game files from NX2navi itself, so no `.nup` is needed.
-4. The patch is tested on NX2navi **0.9.0**. On another version the installer tells you and lets you install at your own risk.
-5. Pick PlayStation or Xbox buttons in NX2navi's own settings (Controls).
-
-#### 5) Build NX2navi (no NX2navi yet)
-
-1. Pick "Build NX2navi", then "Choose game file" and select your `.nup` (version 1.1.1, original, with no patch on it).
-2. Pick the version: **NX2navi 0.9.0 (tested)**, the default, or "The latest (at your own risk)".
-3. Press "Build and install" and choose where it goes: **an NTFS drive** with 40 GB free (USB drives with exFAT make the build very slow).
-4. The installer downloads NX2navi from its GitHub page, checks its files, builds the game on your PC (30 to 40 minutes), then adds the patch and copies your newest save.
-5. The game is in a `Zelda OoT (NX2navi)` folder: start `ocarina.exe` from it.
-
-In Hookshot and NX2navi lines stay centred; the alignment options are for emulators only.
+In the ports lines stay centred; the alignment options are for emulators only.
 
 ### Move your save
 
-- In Longshot, Hookshot and NX2navi, step 3 "Move my save" copies your save from Fritchii, Lichii or Eden, or from one port to the other (NX2navi to Hookshot or back). The installer finds the save, or you choose the folder.
-- **Going back to the emulator?** The same step has "Move it to the emulator": it copies the Hookshot or NX2navi save to Fritchii, Lichii or Eden. The emulator's old save is backed up in `%LOCALAPPDATA%\ZeldaOoTArabic\save-backups`. Game not found in the emulator? Start it there once, then use Open Save Data Location and choose that folder.
-- The old save is not deleted: Hookshot keeps a copy in `user\save-backups`, and NX2navi keeps one by itself.
+- On a PC port, step 3 "Move my save" copies your save into the port from Fritchii, Lichii, Eden or another port. The installer finds the save, or you choose the folder.
+- **Going back to the emulator?** The same step has "Move it to the emulator". The emulator's old save is backed up in `%LOCALAPPDATA%\ZeldaOoTArabic\save-backups`. Game not found in the emulator? Start it there once, then use Open Save Data Location and choose that folder.
+- The old save is not deleted: the installer keeps a copy before moving.
 - Save not found? Press "Where is my save?": the easiest way is to right-click the game in the emulator, then Open Save Data Location, and choose the folder that opens.
 - **From the 1.1.1 file to the 2.0.0 file:** both are the same game and the same save. In an emulator the save lives in the emulator, not in the game file, so changing the file keeps it: install the patch on the new file and carry on.
 - Close the game and the emulator before moving a save.
 
 #### Mod files (Mac and any port or emulator)
 
-Download [`ZeldaOoT-Arabic-3.0.1-Mod-Files.zip`](https://github.com/OSAMAxALHARBI/ZeldaOcarinaOfTimeRemake-Arabic/releases/latest/download/ZeldaOoT-Arabic-3.0.1-Mod-Files.zip) from [Releases](../../releases/latest) and extract it. It holds an `Arabic (iOsamai)` folder (`romfs` and `exefs`) with the El Messiri font and every line centred. Copy it into the mods folder of what you play with:
-- **An emulator on Mac** (Eglantine or Lichii, Apple Silicon M1 or newer) **or any other emulator:** the game's mod folder (title `0400486024DEC000`), the way that emulator adds mods.
-- **Another PC port:** the `mods` folder next to the game's exe. (For Hookshot and NX2navi use the installer: easier and tested.)
+Download [`ZeldaOoT-Arabic-3.1.0-Mod-Files.zip`](https://github.com/OSAMAxALHARBI/ZeldaOcarinaOfTimeRemake-Arabic/releases/latest/download/ZeldaOoT-Arabic-3.1.0-Mod-Files.zip) from [Releases](../../releases/latest) and extract it. It holds two folders with the El Messiri font: `Arabic (iOsamai)` (the whole patch) and `Arabic (iOsamai) - emulators only` (centres every line, for emulators only).
+- **An emulator on Mac** (Eglantine or Lichii, Apple Silicon M1 or newer) **or any other emulator:** copy both folders into the game's mod folder (title `0400486024DEC000`), the way that emulator adds mods. Fritchii 6 adds new mods switched off: turn it on in Add-Ons.
+- **A PC port:** copy only `Arabic (iOsamai)` into the `mods` folder in the game folder, and make the line without # in `language.txt` say `en-US`. (The installer is easier and tested: pick "PC Port".)
 
 Your game must be version 1.1.1, in English. This route is **not tested by the author** on every device and port. If you try it, tell me on the contact page at iosamai.com.
 
 The program opens in Arabic; the English button at the top switches it to English.
 
-### Extra mods
+### The mods that were in 3.0
 
-Step 4, "Extra mods", holds mods tested with the patch: each has pictures and a short text, some a video, and one switch; then press Apply. They go into the emulator's mod folder exactly as their authors made them, and you can turn them off any time on the same page.
+The installer no longer adds mods. If you added some with an earlier version, it finds them and one button removes them; the Arabic stays. Want mods? Get them from their authors' pages.
 
-| Mod | What it does | Author | Licence |
-|---|---|---|---|
-| [Always-On Rupee Counter](https://gamebanana.com/mods/737829) | the Rupee counter always on screen (current & max, or current only) | PixelSage | CC BY-NC-ND 4.0 |
-| [HUD of Time](https://gamebanana.com/mods/738051) | the world clock on screen (12 or 24 hour) | PixelSage | CC BY-NC-ND 4.0 |
-| [Auto Jump](https://gamebanana.com/mods/739034) | Link jumps off ledges by himself, like in 1998 | HanSoloBlaster, afiaka87 | MIT |
-| [Fast Travel](https://gamebanana.com/mods/737882) | a warp menu on L3 + R3 (visited places or all places) with pictures | HanSoloBlaster | MIT |
-| [Movement Speed Increase](https://gamebanana.com/mods/739234) | sprint 1.5x faster | Zerossa | MIT |
-| [Hero Mode](https://gamebanana.com/mods/738612) | double damage, no dropped hearts | p3k07 | CC BY-NC-ND 4.0 |
-| [Button prompts](https://github.com/exgde/oot-switch2-button-prompts) | PlayStation, Xbox or Steam Deck buttons, Arabic logo kept | exgde | downloaded from the author's page |
+### The translation in 3.1.0
 
-- All are for emulators only, except Hero Mode, which also works in Hookshot and NX2navi. The others change the game's code, which the ports do not take. (Hookshot and NX2navi show your pad's buttons by themselves.)
-- All are off at first. If the installer finds mods already installed in your emulator, it tells you and shows them on; you can turn them off.
-- Every mod is inside the program, except the PlayStation, Xbox and Steam Deck buttons: they download from their author's page when you pick them (about 67 MB).
-- A mod you already installed yourself shows as "installed by you" and is left alone.
-- Fast Travel with all places: back up your save first.
+- The job titles in the ending credits are now in Arabic (234 lines); people's names stay as the game writes them.
+- Area names read correctly in Longshot's Progress panel (they were mirrored).
 
 ### The translation in 3.0.0
 
@@ -340,11 +246,11 @@ fonts and give them to any of the four parts; the program remembers them next ti
 
 ### Uninstall
 
-Open the program, pick the same route and the same file (or folder), and in step 5, "Install", press "Remove the patch" and confirm:
+Open the program, pick the same route and the same file (or folder), and in step 4, "Install", press "Remove the patch" and confirm:
 - Game file: the original file comes back exactly as it was.
-- Longshot, Hookshot and NX2navi: the `mods\Arabic (iOsamai)` folder is deleted (in Hookshot the English files also come back if they came from 2.0).
+- PC port: the `Arabic (iOsamai)` folder is deleted from the port's mods and your language comes back.
 - Mod files: delete the `Arabic (iOsamai)` folder from the mods folder.
-- Extra mods: on the Extra mods page, turn the mod off, then press Apply.
+- Mods from an earlier version: the "Remove the mods" button in the same step.
 
 ### Known issues
 
@@ -360,8 +266,7 @@ Fonts, all under the SIL Open Font License 1.1 (files in `licenses/`): El Messir
 Vazirmatn, Lalezar, Alexandria, Alan Sans, Marhey, Playpen Sans Arabic; Kufam for the logo line (an image; the font
 file itself is not included).
 
-The installer uses HarfBuzz (Old MIT), HarfBuzzSharp (MIT), ZstdSharp (MIT), zstd (BSD) and Microsoft WebView2 (BSD); the
-MIT notices of the bundled Auto Jump, Fast Travel and Movement Speed mods are there too. All notices are in
+The installer uses HarfBuzz (Old MIT), HarfBuzzSharp (MIT), ZstdSharp (MIT), zstd (BSD) and Microsoft WebView2 (BSD). All notices are in
 `licenses/`.
 
 All my translations: https://iosamai.com

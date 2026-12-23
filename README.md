@@ -1,10 +1,11 @@
 # تعريب ريميك The Legend of Zelda: Ocarina of Time | Ocarina of Time Remake Arabic
 
-<p align="center"><a href="https://iosamai.com/zelda-ocarina-of-time/"><img src="images/iosamai.png" alt="iosamai.com" height="64"></a></p>
+<p align="center"><a href="https://iosamai.com/zelda-ocarina-of-time/"><img src="images/iosamai.png" alt="iosamai.com" height="64"></a> <a href="https://longshot-mods.magicbean.dev/mods/iosamai/arabic/"><img src="images/longshot-mods-card.png" alt="Longshot Mods" height="64"></a></p>
 
 <p align="center">
 <a href="https://github.com/OSAMAxALHARBI/ZeldaOcarinaOfTimeRemake-Arabic/releases/latest"><img src="https://img.shields.io/github/downloads/OSAMAxALHARBI/ZeldaOcarinaOfTimeRemake-Arabic/total?style=for-the-badge&label=Downloads&color=d4a843" alt="Downloads"></a>
 <a href="https://iosamai.com/zelda-ocarina-of-time/"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fiosamai.com%2Fdata%2Fbadge-zelda-ocarina-of-time.json&style=for-the-badge" alt="Website views"></a>
+<a href="https://longshot-mods.magicbean.dev/mods/iosamai/arabic/"><img src="https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fgit.magicbean.dev%2FMagicBeanDev%2FLongshotMods%2Fraw%2Fbranch%2Fmain%2Fmods%2Fiosamai%2Farabic.toml&query=%24.release%5B-1%3A%5D.version&label=Longshot%20Mods&prefix=v&style=for-the-badge&color=5b7f3a" alt="Longshot Mods"></a>
 </p>
 
 ![](images/01.jpg)
@@ -14,6 +15,19 @@
 تعريب كامل لريميك The Legend of Zelda: Ocarina of Time (زيلدا: أوكارينا الزمن، أوكارينا أوف تايم) على نينتندو سويتش 2 (الإصدار 1.1.1، ويشمل ملف 2.0.0): الحوارات، القوائم والإعدادات، أسماء الأماكن والشخصيات، الأدوات والمعدات، شروح الحركات، والتلميحات والرسائل، وأيضًا شعار اللعبة وأسماء الزعماء. التعريب يحل محل الإنجليزية.
 
 > **تعريب فقط، بدون أي ملفات من اللعبة.** لازم تكون عندك نسختك الخاصة من اللعبة. هذا المستودع ما فيه لعبة ولا مفاتيح ولا روابط تحميل لها.
+
+## ثبّت التعريب من داخل Longshot 4 بدون تحميل
+
+التعريب موجود في [صفحة مودات Longshot](https://longshot-mods.magicbean.dev/mods/iosamai/arabic/)، فتقدر تثبّته من Longshot نفسه بدون ما تحمّل شيء من هنا:
+
+1. افتح Longshot واضغط **Mods** ثم **Add mods**.
+2. اكتب `iosamai/arabic` في **Search mods**.
+3. اضغط **Install** وفعّل المود.
+4. اختر لغة اللعبة **English (US)**، لأن العربية تحل محل النص الإنجليزي.
+
+![التعريب في صفحة مودات Longshot](images/longshot-mods.jpg)
+
+الخط ثابت في هذا المود. إذا تبي تختار خط ثاني، استخدم البرنامج كما في «التثبيت» تحت.
 
 ## اللي تحتاجه
 
@@ -74,7 +88,7 @@
 - **محاكي على Mac** (Eglantine أو Lichii، لأجهزة Mac بمعالج Apple M1 وأحدث) **أو أي محاكي ثاني:** انسخ المجلدين لمجلد مودات اللعبة (رقمها `0400486024DEC000`)، بالطريقة اللي يشرحها المحاكي. في Fritchii 6 المود الجديد يبدأ مقفل: فعّله من Add-Ons.
 - **بورت على الكمبيوتر:** انسخ `Arabic (iOsamai)` فقط لمجلد `mods` في مجلد اللعبة، وخلّ السطر اللي بدون # في `language.txt` هو `en-US`. (البرنامج أسهل ومجرب: اختر «بورت PC».)
 
-لعبتك لازم تكون الإصدار 1.1.1 وبالإنجليزي. هذي الطريقة **ما اختبرها صاحب التعريب** على كل الأجهزة والـ Ports. إذا جربتها، قل لي من صفحة التواصل في iosamai.com.
+لعبتك لازم تكون الإصدار 1.1.1 وبالإنجليزي. **ما اختبرت** هذي الطريقة على كل الأجهزة والـ Ports. إذا جربتها، قل لي من صفحة التواصل في iosamai.com.
 
 البرنامج بالعربي، وفيه زر English فوق إذا تبيه بالإنجليزي.
 
@@ -148,6 +162,19 @@ logo and the boss title cards. The Arabic replaces English.
 > **Arabic patch only, no game files.** You need your own copy of the game. This repository holds no game, no keys and
 > no download links for it.
 
+### Longshot 4: install from inside Longshot, no download
+
+The patch is on the [Longshot Mods page](https://longshot-mods.magicbean.dev/mods/iosamai/arabic/), so you can install it from Longshot itself without downloading anything here:
+
+1. Open Longshot and click **Mods**, then **Add mods**.
+2. Type `iosamai/arabic` into **Search mods**.
+3. Click **Install** and turn the mod on.
+4. Set the game language to **English (US)**: the Arabic replaces the English text.
+
+![The patch on the Longshot Mods page](images/longshot-mods.jpg)
+
+This mod has one fixed font. To choose another font, use the installer (Install, below).
+
 ### What you need
 
 1. The game's `.nup` file at version **1.1.1**: either a merged 1.1.1 file, or the base game with the update
@@ -208,7 +235,7 @@ Download [`ZeldaOoT-Arabic-3.1.0-Mod-Files.zip`](https://github.com/OSAMAxALHARB
 - **An emulator on Mac** (Eglantine or Lichii, Apple Silicon M1 or newer) **or any other emulator:** copy both folders into the game's mod folder (title `0400486024DEC000`), the way that emulator adds mods. Fritchii 6 adds new mods switched off: turn it on in Add-Ons.
 - **A PC port:** copy only `Arabic (iOsamai)` into the `mods` folder in the game folder, and make the line without # in `language.txt` say `en-US`. (The installer is easier and tested: pick "PC Port".)
 
-Your game must be version 1.1.1, in English. This route is **not tested by the author** on every device and port. If you try it, tell me on the contact page at iosamai.com.
+Your game must be version 1.1.1, in English. I have **not tested** this route on every device and port. If you try it, tell me on the contact page at iosamai.com.
 
 The program opens in Arabic; the English button at the top switches it to English.
 
